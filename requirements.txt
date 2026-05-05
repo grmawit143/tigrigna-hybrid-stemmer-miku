@@ -1,0 +1,6 @@
+numpy==2.0.2
+pandas
+tensorflow==2.20.0
+scikit-learn==1.6.1
+matplotlib
+statsmodels
