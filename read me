@@ -1,0 +1,67 @@
+# Hybrid Tigrigna Stemming System
+
+## 📌 Project Overview
+This project presents a hybrid stemming system for the Tigrigna language that integrates a **context-free rule-based stemmer** with a **context-aware BiLSTM neural network enhanced with attention mechanism**. The system is designed to handle complex morphological phenomena such as inflection, derivation, reduplication, and irregular word forms.
+
+The hybrid approach combines linguistic knowledge with deep learning to improve stemming accuracy in a low-resource language setting.
+
+---
+
+## ⚙️ System Architecture
+The system consists of:
+- Rule-Based Stemmer (prefix, suffix, reduplication handling)
+- BiLSTM Neural Network
+- Self-Attention Mechanism
+- Morphological Feature Engineering
+- Adaptive Hybrid Decision Module
+
+---
+
+## 📊 Dataset
+- Total tokens: 32,151 Tigrigna words
+- Categories: regular, irregular, stop words, reduplication types, ambiguous words
+- Split: 70% training, 15% validation, 15% testing
+
+---
+
+## 📈 Experimental Results
+- Accuracy: **90.44%**
+- Precision: **0.94**
+- Recall: **0.90**
+- F1-score: **0.91**
+- Rule-Based Accuracy: 51.32%
+- BiLSTM Accuracy: 64.95%
+
+The hybrid model significantly outperforms baseline approaches.
+
+---
+
+## 🧪 Reproducibility
+
+All experiments were conducted with a fixed random seed:
+
+- Seed: 42
+- Python: 3.12.13
+- TensorFlow: 2.20.0
+- NumPy: 2.0.2
+- Scikit-learn: 1.6.1
+
+Deterministic settings were applied across TensorFlow, NumPy, and Python to ensure reproducibility.
+
+---
+
+## ⚖️ Ethics Statement
+
+This research utilizes publicly available Tigrigna text data and does not involve human participants, personal data collection, or human subject experimentation. Therefore, no ethical approval was required.
+
+The dataset is released for academic and research use under a **Creative Commons Attribution-NonCommercial (CC BY-NC)** license.
+
+It is acknowledged that the dataset may contain domain bias toward formal/news-style texts, which may affect model generalization.
+
+---
+
+## 🚀 How to Run
+
+```bash
+pip install -r requirements.txt
+python hybrid_stemmer.py
