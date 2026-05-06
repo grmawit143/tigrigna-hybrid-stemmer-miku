@@ -1,6 +1,7 @@
-numpy==2.0.2
-pandas
 tensorflow==2.20.0
+numpy==2.0.2
 scikit-learn==1.6.1
-matplotlib
-statsmodels
+
+# Optional (used for data handling and visualization)
+pandas==2.2.2
+matplotlib==3.9.0
